@@ -1,3 +1,0 @@
-moviepy>=2.0
-faster-whisper
-google-genai
